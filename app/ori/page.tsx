@@ -35,7 +35,7 @@ O destino, nessa perspectiva, não deve ser entendido apenas como algo imutável
         </p>
         <h2 className=" subtitle items-center ">As divisões do Orí</h2>
         <p className="text-content mx-auto max-w-190 whitespace-pre-line text-justif">
-          Na abordagem apresentada por Odé Kileuy e Vera de Oxaguiã, em *O Candomblé bem explicado*, o Orí possui duas divisões principais: **Orí Odẹ**, a cabeça externa e física, e **Orí Inú**, a cabeça interna e espiritual. Além delas, os autores apresentam Ìpòrí e Orí Apẹ̀rẹ̀ como aspectos relacionados à constituição e à sustentação do Orí.
+          Na abordagem apresentada por Odé Kileuy e Vera de Oxaguiã, em O Candomblé bem explicado, o Orí possui duas divisões principais: Orí Odẹ, a cabeça externa e física, e Orí Inú, a cabeça interna e espiritual. Além delas, os autores apresentam Ìpòrí e Orí Apẹ̀rẹ̀ como aspectos relacionados à constituição e à sustentação do Orí.
 
 Essas dimensões não devem ser compreendidas como partes isoladas. Elas formam uma unidade, na qual a existência física e a espiritual estão relacionadas.
         </p>
@@ -70,11 +70,11 @@ Na abordagem de Kileuy e Vera de Oxaguiã, Orí Inú está diretamente relaciona
         </p>
         <h3 className="menu-link">3. Ìpòrí (Iporí) — A essência espiritual individual</h3>
         <p className="text-content mx-auto max-w-190 whitespace-pre-line text-justify">
-          {`Na classificação apresentada em *O Candomblé bem explicado*, Ìpòrí corresponde ao núcleo central de Orí Inú. É relacionado à matéria sagrada que particulariza a constituição espiritual do indivíduo e estabelece sua ligação com a dimensão divina.
+          {`Na classificação apresentada em O Candomblé bem explicado, Ìpòrí corresponde ao núcleo central de Orí Inú. É relacionado à matéria sagrada que particulariza a constituição espiritual do indivíduo e estabelece sua ligação com a dimensão divina.
 
 Essa compreensão destaca que cada pessoa possui uma constituição própria, relacionada à sua individualidade e às suas relações com as divindades.
 
-O conceito de Ìpòrí também aparece em estudos sobre a tradição iorubá associado à matéria primordial da qual a cabeça espiritual é constituída. O pesquisador Babatunde Lawal, por exemplo, aborda o elemento *òkè ìpòrí* ao analisar as representações da cabeça na arte iorubá.
+O conceito de Ìpòrí também aparece em estudos sobre a tradição iorubá associado à matéria primordial da qual a cabeça espiritual é constituída. O pesquisador Babatunde Lawal, por exemplo, aborda o elemento òkè ìpòrí ao analisar as representações da cabeça na arte iorubá.
 
 Assim, Ìpòrí pode ser compreendido, dentro dessa abordagem, como um aspecto profundo da constituição espiritual do indivíduo, relacionado à sua origem e identidade.`}
        </p>
