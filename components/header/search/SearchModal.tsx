@@ -1,4 +1,4 @@
-import { useRef, useEffect } from 'react';
+import { useRef, useEffect, useState } from 'react';
 import { useSearch } from '../hooks/useSearch';
 import { SearchResults } from './SearchResults';
 
