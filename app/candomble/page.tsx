@@ -282,6 +282,9 @@ export default function SobreCandomble() {
                   Juana Elbein dos Santos - Os Nagô e a Morte: Pàde, Àsèsè e o
                   Culto Égun na Bahia.
                 </li>
+                <li>
+                  Odé Kileuy- O candomblé bem explicado: nações Bantu, Iorubá e Fon
+                  </li>
               </ul>
             </aside>
           </div>
