@@ -18,6 +18,7 @@ export const menuGroups = [
       { href: '/aduras-canticos', label: 'Aduras' },
       { href: '/elementos', label: 'Elementos' },
       { href: '/ori', label: 'Ori' },
+      { href: '/hierarquia', label: 'Hierarquia' }
     ],
   },
   {

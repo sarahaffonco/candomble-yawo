@@ -1,11 +1,6 @@
-import ContentCard from "@/components/contentCard";
 import Header from "@/components/header/Header";
-import { orixas } from "@/data/orixas";
-import { getCardImagePath } from "@/lib/cardImages";
 
-type OrixaItem = (typeof orixas)[number];
-
-export default function OrixasPage() {
+export default function OriPage() {
   return (
     <div>
       <Header />
