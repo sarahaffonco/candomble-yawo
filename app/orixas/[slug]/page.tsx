@@ -46,7 +46,9 @@ export default async function OrixaPage({
 
           <div className="space-y-16 text-justify">
             {/* Descrição principal */}
-            <p className="text-content leading-loose">{orixa.descricao}</p>
+            <p className="text-content leading-loose whitespace-pre-line">
+              {orixa.descricao}
+            </p>
 
             {/* Domínio */}
             <div className="h-2"></div>

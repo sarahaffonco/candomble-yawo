@@ -168,7 +168,7 @@ lanceta, macela-miúda, marcela-miúda, rabo-de-foguete, rabo-de-rojão, sapé-m
     nome: "ARRUDA",
     nomeCientifico: " Ruta graveolens",
     nomeTradicional: " Atopá Ku ",
-    imagem: "/images/herbario/arruda.png",
+    imagem: "/images/herbario/arruda.jpeg",
     descricao: `É considerada uma erva quente e ou agressiva. Existem dois tipos popularmente conhecidos como arruda macho, (de folhas
 maiores e mais alongadas) e a arruda fêmea (de folhas menores e mais arredondadas)`,
     caracteristicas: `Seus verbos de ação são: consumir, purificar`,

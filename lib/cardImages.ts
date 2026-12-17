@@ -1,6 +1,7 @@
 const cardImageMap: Record<string, string> = {
   esu: "Esu.jpg",
   ogum: "OGUN.jpg",
+  ogun: "OGUN.jpg",
   oxossi: "Oxossi.jpg",
   logun: "Logun.jpg",
   ossaim: "Ossain.jpg",

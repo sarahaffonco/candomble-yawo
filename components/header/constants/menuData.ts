@@ -14,7 +14,7 @@ export const menuGroups = [
     label: 'Saberes',
     items: [
       { href: '/herbario', label: 'Herbário' },
-      {href: '/orin-ewe', label: 'Orin de Ewe'},
+      {href: '/orin', label: 'Orin de Ewe'},
       { href: '/aduras-canticos', label: 'Aduras' },
       { href: '/elementos', label: 'Elementos' },
     ],
