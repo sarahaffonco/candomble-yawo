@@ -24,7 +24,9 @@ export const orixas: Orixa[] = [
     slug: "esu",
     imagem: "/images/orixas/Esu.png",
     nome: "Esu",
-    descricao: `Èṣù (Exu) é o orixá da comunicação, do movimento, da paciência e da ordem cósmica. É o mensageiro divino que faz a ponte inquebrável entre o mundo dos humanos (Aiyé) e o dos deuses (Orun). Injustamente e erroneamente associado a figuras demoníacas pelo sincretismo religioso colonizador, Exu é, na verdade, o princípio da vida, da fertilidade e do dinamismo. Sem Exu, nada existe e nada se move. Ele é o senhor do Àṣẹ (axé) e, por determinação suprema, é o primeiro a ser reverenciado e alimentado em qualquer cerimônia.`,
+    descricao: `Èṣù (Exu) é o orixá da comunicação, do movimento, da paciência e da ordem cósmica. É o mensageiro divino que faz a ponte inquebrável entre o mundo dos humanos (Aiyé) e o dos deuses (Orun). Injustamente e erroneamente associado a figuras demoníacas pelo sincretismo religioso colonizador, Exu é, na verdade, o princípio da vida, da fertilidade e do dinamismo. Sem Exu, nada existe e nada se move. Ele é o senhor do Àṣẹ (axé) e, por determinação suprema, é o primeiro a ser reverenciado e alimentado em qualquer cerimônia.
+
+    Uma particularidade se dá ao Bára “morador do corpo” (ungbà ará) ou “rei do corpo” (obá ará). É aquele que proporciona a força, os movimentos, que rege os órgãos internos e imprime e introjeta a energia no nosso organismo. Representa a carapaça protetora que produz dinamismo e propulsiona e permite que a pessoa evolua,sendo também quem faz a intercomunicação do homem com o seu orixá.`,
 
     dominio: `As encruzilhadas, as portas, os mercados, as estradas, as trocas comerciais, a comunicação, a fertilidade (o falo), as feiras e o princípio de tudo o que se move, se transforma e gera vida.`,
 
@@ -34,7 +36,7 @@ export const orixas: Orixa[] = [
 
     semana: `Segunda-feira.`,
 
-    caracteristicasFilhos: `Os filhos de Exu são extremamente carismáticos, comunicativos, persuasivos e alegres. Possuem uma inteligência rápida, sagaz e são excelentes negociadores, com grande facilidade para o comércio, para o debate e para resolver problemas intrincados. São pessoas intensas, que amam os prazeres da vida, não guardam papas na língua e podem ser geniosos, imprevisíveis ou vingativos se forem enganados. Como seu pai orixá, são donos de uma energia inesgotável, não suportam a monotonia e estão sempre em movimento físico ou intelectual.`,
+    caracteristicasFilhos: `Os filhos de Exu (Exussi) são extremamente carismáticos, comunicativos, persuasivos e alegres. Possuem uma inteligência rápida, sagaz e são excelentes negociadores, com grande facilidade para o comércio, para o debate e para resolver problemas intrincados. São pessoas intensas, que amam os prazeres da vida, não guardam papas na língua e podem ser geniosos, imprevisíveis ou vingativos se forem enganados. Como seu pai orixá, são donos de uma energia inesgotável, não suportam a monotonia e estão sempre em movimento físico ou intelectual.`,
 
     qualidades: [
       {
@@ -78,14 +80,63 @@ export const orixas: Orixa[] = [
         historia: "Nas lendas cósmicas, Iná é quem traz a faísca da criação e domina o princípio do fogo antes mesmo da existência humana. É o responsável por acender a comunicação, sendo frequentemente invocado no início dos rituais para esquentar o ambiente, trazer eneria via e o Axé transformador.",
         cores: "Vermelho fogo, laranja e preto.",
         ligacao: "Xangô e Iansã (Oyá)."
+      },
+      {
+        nome: "Èṣù Alê",
+        caracteristicas: "Associado às ruas, aos grandes movimentos e às transformações intensas. Representa a força dinâmica que atua nos espaços de circulação e nos acontecimentos que podem alterar o curso da vida.",
+        historia: "Em O Candomblé bem explicado, Alê é apresentado como o 'senhor das ruas', relacionado aos grandes movimentos e às catástrofes. Sua atuação está associada à dinâmica dos caminhos e às forças que provocam mudanças profundas. A obra identifica essa denominação como pertencente à nação Efon, aspecto que deve ser considerado ao estudar suas relações com o Candomblé Ketu.",
+        cores: "Não há cores específicas atribuídas a Èṣù Alê na referência consultada. As cores gerais de Èṣù não devem ser tomadas automaticamente como cores exclusivas dessa denominação.",
+        ligacao: "Não há ligação específica com outro Òrìṣà indicada na referência consultada."
+      },
+      {
+        nome: "Èṣù Aquessã",
+        caracteristicas: "Associado ao jogo de búzios, à comunicação oracular e à relação com os conhecimentos transmitidos por Ifá. É apresentado como auxiliar do Bàrà do sacerdote.",
+        historia: "Aquessã, também registrado como Akesan, é descrito como o senhor do jogo de búzios. Sua atribuição está relacionada ao universo da consulta oracular e à comunicação com os conhecimentos de Ifá. Na obra consultada, também aparece como auxiliar do Bàrà do sacerdote, participando simbolicamente dessa relação entre o ser humano e os caminhos revelados pelo oráculo.",
+        cores: "Não há cores específicas atribuídas a Èṣù Aquessã na referência consultada.",
+        ligacao: "Òrúnmìlà e Ifá."
+      },
+      {
+        nome: "Èṣù Ojixebó",
+        caracteristicas: "Mensageiro e transportador das oferendas. Representa a comunicação entre o Àiyé e o Ọ̀run e o movimento necessário para que os pedidos e as oferendas sejam encaminhados.",
+        historia: "Ojixebó, grafado na obra como Òjíṣẹ́ Ebó, é apresentado como o mensageiro encarregado de levar os sacrifícios rituais e os pedidos ao Ọ̀run. Sua função está relacionada ao transporte e à comunicação entre os mundos, permitindo que as oferendas cumpram seu percurso dentro da cosmologia iorubá.",
+        cores: "Não há cores específicas atribuídas a Èṣù Ojixebó na referência consultada.",
+        ligacao: "Relaciona-se à comunicação entre o Àiyé e o Ọ̀run e ao encaminhamento das oferendas. A referência não indica ligação exclusiva com outro Òrìṣà."
+      },
+      {
+        nome: "Èṣù Eleru",
+        caracteristicas: "Associado ao carrego ritual e ao transporte daquilo que precisa ser encaminhado para longe. Representa o movimento de retirada e condução dos elementos relacionados às obrigações.",
+        historia: "Eleru, também grafado como Elèrù, é descrito como o Exu do carrego. Sua função está relacionada a levar para longe os males e as cargas que dificultam os caminhos das pessoas. Na obra consultada, também aparece ligado a Babá Egum, indicando uma relação com o universo dos ancestrais e com determinadas responsabilidades rituais.",
+        cores: "Não há cores específicas atribuídas a Èṣù Eleru na referência consultada.",
+        ligacao: "Babá Egum."
+      },
+      {
+        nome: "Èṣù Elebara",
+        caracteristicas: "Associado ao poder, à transformação e ao movimento. Representa a força capaz de modificar situações, movimentar os caminhos e possibilitar mudanças.",
+        historia: "Elebara, também grafado como Elégbára, é apresentado como o senhor do poder e o Exu da transformação. Sua atuação está relacionada à força que movimenta e modifica a realidade. A obra também o descreve como administrador das longas estradas e companheiro de Ògún, destacando sua relação com os caminhos e com as forças que permitem a transformação.",
+        cores: "Não há cores específicas atribuídas a Èṣù Elebara na referência consultada.",
+        ligacao: "Ògún e Yemọjá."
+      },
+      {
+        nome: "Èṣù Ocotô",
+        caracteristicas: "Associado à evolução, à multiplicação e ao aprimoramento. Representa o desenvolvimento contínuo, a expansão e a capacidade de transformação dos seres.",
+        historia: "Ocotô, também grafado como Okoto, é apresentado como o senhor da evolução. Sua representação está relacionada ao caracol, cuja forma espiralada pode ser compreendida como imagem de crescimento e desenvolvimento. É descrito como aquele que possibilita a multiplicação e o aprimoramento do ser humano, estando relacionado aos conhecimentos de Òrúnmìlà.",
+        cores: "Não há cores específicas atribuídas a Èṣù Ocotô na referência consultada.",
+        ligacao: "Òrúnmìlà."
       }
+
     ]
   },
   {
     slug: "ogum",
     imagem: "/images/orixas/Ogum.png",
     nome: " Ogum ",
-    descricao: `Ogum é o orixá do ferro, da guerra, do fogo e da tecnologia. É o grande ferreiro divino, o desbravador que forja as ferramentas tanto para a batalha quanto para a agricultura, sendo a força que impulsiona o progresso civilizatório. Respeitado como o patrono de todos aqueles que trabalham com metais, ele é o arquétipo do trabalhador incansável, do guerreiro valente e do líder que abre os caminhos no meio das dificuldades.`,
+    descricao: `Ogum é o orixá do ferro, da guerra, do fogo e da tecnologia. É o grande ferreiro divino, o desbravador que forja as ferramentas tanto para a batalha quanto para a agricultura, sendo a força que impulsiona o progresso civilizatório. Respeitado como o patrono de todos aqueles que trabalham com metais, ele é o arquétipo do trabalhador incansável, do guerreiro valente e do líder que abre os caminhos no meio das dificuldades.
+
+    Ogum pode ser chamado de um orixá plural, pois também está inserido na produção
+de alimentos, sendo um dos pioneiros na agricultura, com Oxaguiã e o orixá Ocô, e também
+na vida na mata, com Oxóssi. Por sua maleabilidade e pelas possibilidades que deu ao
+homem, ao criar as ferramentas, tornou-se um desbravador na grande produção dos
+alimentos, na caça e na pesca.`,
 
     dominio: `As estradas, as ferrovias, a tecnologia, a metalurgia, o meio das matas fechadas (onde desbrava as trilhas), as portas e os campos de batalha.`,
 
@@ -95,7 +146,7 @@ export const orixas: Orixa[] = [
 
     semana: `Terça-feira.`,
 
-    caracteristicasFilhos: `Os filhos de Ogum são pessoas extremamente ativas, práticas, diretas e batalhadoras. Possuem enorme energia física e mental, não suportando ficar parados ou presos à rotina. São francos, muitas vezes ao ponto da rudeza, pois detestam falsidade e rodeios. Donos de um temperamento explosivo e impaciente, irritam-se com facilidade, mas não costumam guardar rancor após a tempestade passar. São líderes natos, protetores leais dos seus amigos e parceiros, e enfrentam qualquer obstáculo de frente, sem medo das consequências.`,
+    caracteristicasFilhos: `Os filhos de Ogum (ogunssi) são pessoas extremamente ativas, práticas, diretas e batalhadoras. Possuem enorme energia física e mental, não suportando ficar parados ou presos à rotina. São francos, muitas vezes ao ponto da rudeza, pois detestam falsidade e rodeios. Donos de um temperamento explosivo e impaciente, irritam-se com facilidade, mas não costumam guardar rancor após a tempestade passar. São líderes natos, protetores leais dos seus amigos e parceiros, e enfrentam qualquer obstáculo de frente, sem medo das consequências.`,
 
     qualidades: [
       {
@@ -146,7 +197,12 @@ export const orixas: Orixa[] = [
     slug: "oxossi",
     imagem: "/images/orixas/Oxossi.png",
     nome: " Oxossi ",
-    descricao: `Òṣóòṣì (Oxóssi) é o orixá da caça, das matas, da fartura e do sustento. Reverenciado como o grande Rei de Ketu (Alaketu), ele é a divindade provedora, aquele que garante o alimento e a sobrevivência de sua comunidade. Conhecido pelo título de "Otokan Soso" (O caçador de uma flecha só), ele representa a precisão, o foco absoluto e a inteligência astuta que nunca erra o alvo.`,
+    descricao: `Òṣóòṣì (Oxóssi) é o orixá da caça, das matas, da fartura e do sustento. Reverenciado como o grande Rei de Ketu (Alaketu), ele é a divindade provedora, aquele que garante o alimento e a sobrevivência de sua comunidade. Conhecido pelo título de "Otokan Soso" (O caçador de uma flecha só), ele representa a precisão, o foco absoluto e a inteligência astuta que nunca erra o alvo.É
+orixá que ama o ar livre, não aceita cerceamento e nem imposição de limites, gosta do
+movimento, tal como Exu, seu irmão.
+Por ser um orixá de amplo leque de ligações com diversas divindades, o permite fazer parte do dia-a-dia do homem, permitindo a sua conexão através de alguns simbolos, sendo o oguê (ogè), chifres de touro que, friccionados um contra o outro, produzem um som poderoso, que se transforma numa onda de comunicação com este orixá; o eruquerê (ìrukerè), também conhecido como “espanta-mosca”, um símbolo de poder real, na África. Objeto considerado portador
+de poderes mágicos, é muito utilizado pelos caçadores, com o intuito de administrar os
+seres que habitam e protegem as floresta e o ofá (ou damatá), o arco-e-flecha, de quem é o único dignitário, pois seu uso é recorrente somente entre os odés.`,
 
     dominio: `As florestas, o interior das matas virgens, a fauna, a flora, a caça, a fartura, o conhecimento empírico e a busca pela provisão e abundância.`,
 
@@ -156,7 +212,7 @@ export const orixas: Orixa[] = [
 
     semana: `Quinta-feira.`,
 
-    caracteristicasFilhos: `Os filhos de Oxóssi (Odé) são observadores, estrategistas e costumam falar pouco. Têm a mente rápida, calculam seus movimentos e não agem por impulso. Prezam imensamente pela própria liberdade e são avessos a qualquer tipo de prisão ou ciúme doentio, o que os torna arredios em relacionamentos muito sufocantes. São hospitaleiros, não suportam ver alguém passar necessidade, amam a natureza e as artes, mas mudam de humor com facilidade, alternando momentos de grande extroversão com uma necessidade absoluta de isolamento.`,
+    caracteristicasFilhos: `Os filhos de Oxóssi (odessi) são observadores, estrategistas e costumam falar pouco. Têm a mente rápida, calculam seus movimentos e não agem por impulso. Prezam imensamente pela própria liberdade e são avessos a qualquer tipo de prisão ou ciúme doentio, o que os torna arredios em relacionamentos muito sufocantes. São hospitaleiros, não suportam ver alguém passar necessidade, amam a natureza e as artes, mas mudam de humor com facilidade, alternando momentos de grande extroversão com uma necessidade absoluta de isolamento.`,
 
     qualidades: [
       {
@@ -270,7 +326,13 @@ export const orixas: Orixa[] = [
     imagem: "/images/orixas/Ossaim.png",
     nome: "Ossaim",
 
-    descricao: "Ossaim é o orixá das folhas sagradas, da medicina natural e dos segredos botânicos. Ele é o detentor do conhecimento absoluto sobre o poder curativo, ritualístico e mágico das plantas (o 'ewé'). Sem Ossaim, nenhum ritual de candomblé pode ser realizado, pois é ele quem concede o Axé contido nas folhas para sacralizar o ambiente, os objetos e os iniciados.",
+    descricao: `Ossaim é o orixá das folhas sagradas, da medicina natural e dos segredos botânicos. Ele é o detentor do conhecimento absoluto sobre o poder curativo, ritualístico e mágico das plantas (o 'ewé'). Sem Ossaim, nenhum ritual de candomblé pode ser realizado, pois é ele quem concede o Axé contido nas folhas para sacralizar o ambiente, os objetos e os iniciados.
+    
+    Junto a Ossaim, o pequeno Aroni habita as matas, sendo conhecido como o seu
+curandeiro. É ele quem lhe ensina o poder medicinal de suas ervas, mas, em compensação,
+desconhece as palavras mágicas que este orixá utiliza para despertar liturgicamente os
+poderes delas. É aí que reside a primazia de um sobre o outro: Aroni conhece, Ossâim cura,
+e os dois se complementam!`,
 
     dominio: "As florestas, as ervas medicinais, a cura, os segredos da natureza, a botânica e o uso litúrgico das folhas para fins rituais e terapêuticos.",
 
@@ -280,7 +342,7 @@ export const orixas: Orixa[] = [
 
     semana: "Quinta-feira.",
 
-    caracteristicasFilhos: "Os filhos de Ossaim são indivíduos observadores, discretos, inteligentes e muitas vezes reservados. Possuem uma forte inclinação para o estudo, para a natureza e para as artes de cura ou terapias naturais. São pessoas que valorizam sua própria companhia, não sendo dependentes de grandes grupos para se sentirem completos. Têm uma intuição aguçada, são muito organizados com suas ideias e, tal como seu pai orixá, gostam de manter seus segredos e planos protegidos de curiosos.",
+    caracteristicasFilhos: "Os filhos de Ossaim (ewessi) são indivíduos observadores, discretos, inteligentes e muitas vezes reservados. Possuem uma forte inclinação para o estudo, para a natureza e para as artes de cura ou terapias naturais. São pessoas que valorizam sua própria companhia, não sendo dependentes de grandes grupos para se sentirem completos. Têm uma intuição aguçada, são muito organizados com suas ideias e, tal como seu pai orixá, gostam de manter seus segredos e planos protegidos de curiosos.",
 
     qualidades: [
       {
@@ -332,7 +394,14 @@ export const orixas: Orixa[] = [
     imagem: "/images/orixas/Omulu.png",
     nome: "Omulu",
 
-    descricao: `Ọmọlu, também conhecido como Obaluaiyê, é o orixá das doenças, da cura, da terra e da transformação. Ele é o senhor das pestes e das epidemias, mas também o detentor do poder de curá-las. Representa o ciclo da vida, da morte e do renascimento, sendo o guardião dos mortos (Eguns) e o orixá que governa o interior da terra (o solo) e os cemitérios.`,
+    descricao: `Ọmọlu, também conhecido como Obaluaiyê tem o seu nome traduzido como “rei senhor da terra”, é o orixá das doenças, da cura, da terra e da transformação. Ele é o senhor das pestes e das epidemias, mas também o detentor do poder de curá-las. Representa o ciclo da vida, da morte e do renascimento, sendo o guardião dos mortos (Eguns) e o orixá que governa o interior da terra (o solo) e os cemitérios.
+    Obaluaiê possui um símbolo portentoso que o caracteriza, o xaxará (ṣáṣárá), feito
+com as nervuras das folhas novas das palmeiras. O xaxará é enfeitado com pequeninas
+cabaças que representam a contenção de remédios ou substâncias poderosas para produzir
+feitiços ou outros fundamentos. E também servem para espalhar e para limpar as doenças
+do mundo, ou para proporcionar a cura e trazer a tranqüilidade.Possuidor de vários símbolos, Obaluaiê tem no cordão de laguidibá seu principal fiode-
+contas e também o brajá, colar feito com
+carreiras de búzios superpostos.`,
 
     dominio: `A saúde, as doenças contagiosas, a terra, o interior das florestas (onde se escondem as enfermidades), o cemitério, a transformação e a passagem para o mundo espiritual.`,
 
@@ -342,7 +411,7 @@ export const orixas: Orixa[] = [
 
     semana: `Segunda-feira.`,
 
-    caracteristicasFilhos: `Os filhos de Obaluaiyê são frequentemente reservados, introspectivos, observadores e muito responsáveis. Possuem um grande senso de sacrifício e dedicação, sendo pessoas que cuidam do bem-estar dos outros. Podem apresentar uma tendência à melancolia, mas possuem uma força interior admirável. São leais, determinados, protetores e possuem uma conexão profunda com o mistério, a espiritualidade e a capacidade de superação de grandes desafios.`,
+    caracteristicasFilhos: `Os filhos de Obaluaiyê (omolussi) são frequentemente reservados, introspectivos, observadores e muito responsáveis. Possuem um grande senso de sacrifício e dedicação, sendo pessoas que cuidam do bem-estar dos outros. Podem apresentar uma tendência à melancolia, mas possuem uma força interior admirável. São leais, determinados, protetores e possuem uma conexão profunda com o mistério, a espiritualidade e a capacidade de superação de grandes desafios.`,
 
     qualidades: [
       {
